@@ -6,7 +6,7 @@ TAINTED GRAIL: THE FALL OF AVALON VR  v0.1.16 (very early not tested fully at al
 
 Install
 -------
-unzip into game folder
+unzip into game folder (readme in download might say you must have the BepInEx installed but the correct one is already in zip)
 
 You see the world from the hero's eyes (the game is kept in first person). The game's menus and HUD float on a
 screen in front of you.
